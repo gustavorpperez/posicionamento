@@ -1,0 +1,98 @@
+img {
+    width: 200px;
+}
+
+.fantasma {
+    width: 100px;
+}
+
+.icones {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    background-color: aqua;
+    margin-bottom: 50px;
+}
+
+.icones2 {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    background-color: aqua;
+    margin-bottom: 50px;
+}
+
+.icones3 {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    background-color: aqua;
+    margin-bottom: 50px;
+}
+
+.icones4 {
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+    background-color: aqua;
+    margin-bottom: 50px;
+}
+
+.amarelo {
+    background-color: yellow;
+}
+
+.grupoEspacado {  
+    width: 960px; 
+    background-color: yellow;
+    justify-content: space-between;
+    display: flex;
+}
+
+.itensVertical {
+    background-color: aqua;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 960px;
+}
+
+.grupoMenor {
+    width: 340px;
+    display: flex;
+}
+
+.grupoMaior {
+    width: 550px;
+    display: flex;
+}
+
+
+
+.containerRoxo {
+    background-color: aqua;
+    height: 960px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    border: 3px solid green; /
+}
+
+.linhaTopo {
+    background-color: #f0abfc; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.linhaBase {
+    background-color: #f0abfc; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* css finalizado */
